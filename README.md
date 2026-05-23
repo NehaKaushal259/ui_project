@@ -62,6 +62,7 @@ The project follows a modular component-based structure where every UI section i
 
 ``` text
 📌 Main Components
+
 🧭 Navbar → Displays project heading and platform tag
 📝 HeroText → Main heading and customer segmentation description
 ↗️ Arrow → Visual directional icon created with Lucide React
