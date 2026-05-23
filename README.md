@@ -29,6 +29,20 @@ The web application categorizes various groups of banking customers by offering 
 
 
 
+# Screenshots
+
+<p>
+<img src="./src/Components/Images/image1.png" width=45% />
+<img src="./src/Components/Images/image2.png" width=45% />
+</p>
+
+<p>
+<img src="./src/Components/Images/image3.png" width=45% />
+</p>
+
+
+
+
 # 📂 Folder Structure
 
 ``` text
@@ -37,6 +51,8 @@ src/
 │
 ├── Components/
 │   │
+|   ├── Images/
+|   |
 │   ├── Section1/
 │   │   ├── Arrow.jsx
 │   │   ├── HeroText.jsx
