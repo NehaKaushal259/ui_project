@@ -60,6 +60,7 @@ src/
 
 The project follows a modular component-based structure where every UI section is divided into reusable React components for better scalability and maintainability.
 
+``` text
 📌 Main Components
 🧭 Navbar → Displays project heading and platform tag
 📝 HeroText → Main heading and customer segmentation description
@@ -70,7 +71,7 @@ The project follows a modular component-based structure where every UI section i
 ↔️ RightContent → Horizontal scrollable customer cards section
 📄 Page1Content → Main layout wrapper
 🧩 Section1 → Combines Navbar and Page1Content
-
+```
 
 
 
@@ -78,9 +79,11 @@ The project follows a modular component-based structure where every UI section i
 
 The main objective of this project is to improve frontend development skills by building a professional UI layout using modern React practices and utility-first CSS styling.
 
+``` text
 This project focuses on:
 
 Component reusability
 Clean UI structurin
 Modern dashboard aesthetics
 Horizontal scrolling layouts
+```
